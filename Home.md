@@ -46,6 +46,18 @@ https://www.futurelearn.com/courses/back-skills-training-programme
 https://www.ndorms.ox.ac.uk/news/treating-chronic-low-back-pain
 https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(09)62164-4/fulltext
 
+# User Scenarios
+> So this project has come out of real-life user scenarios. The product currently is called "Debbie" so named after one of the people who it is designed to help. The reason voice was selected for this project is because many of the people suffering from chronic pain also struggle to use smartphones. Here are some scenarios to help consider both the solution and design.
+> Debbie - Suffered chronic arthritis from a young age, she had a successful career in IT recruitment until she was in too much pain to work. After many years hitting a wall talking to medical consultants who only had pain relief to offer she is keen to try CBT to help her manage her condition. It's also important for her to track her diet as that can have a big impact on how bad her condition can be day-to-day. She wants to be able to track her diet against her pain level and share that with her doctor to track her progress.
+> Grace - is only 16 years old and has had arthritis since she was about 12. She doesn't want to spend her life on heavy medication and needs a way to help her track and monitor her condition.
+> Peter - fell off a building site broke several bones and damaged his nerves. He struggles with writing and has absolutely chronic back pain for which he has had extensive surgery. He also needs to monitor his blood pressure which can have an effect on what medication he is allowed to take and therefore how he controls his pain levels. His eyesight isn't great as he is in his 60's so he prefers to use the iPad as it has large icons he can see or talk to Alexa.
+> Magnus - injured his leg playing league football. He has a limited range of motion for which he is receiving treatment. He made the injury worse by going back to football(which he loves) too soon. So this time he really needs to be disciplined. He wants to set reminders so he always logs his pain every day whilst he is following his treatment. He also wants to track his diet as he put on a lot of weight without the football training, and has bad allergies which sometimes give him rheumatism.
+
+
+
+
+
+
 
 
 
