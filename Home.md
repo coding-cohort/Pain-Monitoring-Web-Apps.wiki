@@ -60,6 +60,18 @@ https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(09)62164-4/fullt
 
 > > Magnus - injured his leg playing league football. He has a limited range of motion for which he is receiving treatment. He made the injury worse by going back to football(which he loves) too soon. So this time he really needs to be disciplined. He wants to set reminders so he always logs his pain every day whilst he is following his treatment. He also wants to track his diet as he put on a lot of weight without the football training, and has bad allergies which sometimes give him rheumatism. He has weekly and daily goals to help him focus on making progress each week.
 
+# About workflows and professional development environments
+> In most dev teams they use tools like Jira and Github to manage workflows. Usually in agile teams. It's critical to keep some discipline in order to keep work tidy and functioning well. Believe me you start to have major issues with versioning, technical debt etc etc if you don't do this. For this project we will just use Github.
+> > All tasks are listed here on Github as issues regardless of the type of task. Please read the titles of the issues and labels to determine whether it is a User Story, Design requirement or a solution or a bug. I have grouped the tasks and suggest that no more than 3-4 people should work on anyone group building and testing. This is to ensure consistency. Please ensure that everyone in your group is assigned to all the tasks in that group. That is to ensure consistency for build and design. Add a comment to an issue in order that it can be assigned to you. (Its a limitation of Github at the time of writing that you have to assign people once they have commented). 
+> > > Administration once you have worked on a task if you have made specific solution decisions on the task please make notes in the comments on the issue. Similarly for test outputs - tests that don't pass etc. For back and forth discussions - trying to solve a problem together etc please do this on the forums - Gitter or Discord. Admin trails and discipline on all this is almost as important as the code itself. It has a big impact down the line if this stuff gets messy. 
+> > > The final thing is the consistency of discipline with your learning and time. Doing a small task and walking away for 3 weeks won't help you learn much. If you decide to participate decide that you have enough time to put in some effort each day at least to complete the group of tasks. The scope is structured so that the level of difficulty increases with each new phase. You will learn a lot if you stick with it. This is also critical if you want a professional level of output for your work as well. 
+> > > Whilst I am here busy trying to build up my own programming skills again (which suck at right now) I do have nearly 15 years of experience in technology to draw on. I have coached many teams. It is A LOT of administrative overhead for me but its also great to network and learn with all of you. We have all the codes. Like Marc Andreessen says, "its time to build".
+
+
+
+
+
+
 
 
 
